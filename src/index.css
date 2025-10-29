@@ -1,0 +1,84 @@
+body {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    background: #474747;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+header {
+    padding: 2rem 3rem 1.5rem 1.5rem;
+    margin-bottom: 1rem;
+    background: #474747;
+    color: #4cfe4c;
+    border-bottom: 3px solid #b4ceaccc;
+}
+
+header p {
+    color: #b4ceaccc;
+    font-size: 0.95rem;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    color: #4cfe4c;
+}
+
+.containers {
+    padding: 1rem 2rem 0rem 2rem;
+    margin-bottom: 2rem;
+}
+
+.status-card, .info-card {
+    background: white;
+    border-radius: 10px;
+    padding: 1rem 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    margin-top: 1rem;
+}
+
+.status-card.ok {
+    border-left: 6px solid #52c152;
+}
+
+.status-card.error {
+    border-left: 6px solid #ff4d4d;
+    background: #fff3f3;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0.5rem 0;
+}
+
+ul li {
+    margin-bottom: 0.5rem;
+}
+
+.links li {
+    margin-bottom: 0.6rem;
+}
+
+a {
+    color: #52c152;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    color: #666;
+    font-size: 0.9rem;
+    padding: 1rem;
+    border-top: 1px solid #ccc;
+}
