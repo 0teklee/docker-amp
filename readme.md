@@ -1,6 +1,6 @@
 # AMP Local Development Environment (Docker)
 
-![]()
+![readme](readme.png)
 
 Apache + MySQL + PHP + phpMyAdmin 기반의 **로컬 웹 개발환경**입니다.  
 Mac / Linux / Windows 어디서나 **Docker만 설치되어 있으면 바로 실행 가능**합니다.
